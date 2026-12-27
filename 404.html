@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="referrer" content="no-referrer"><title>힐오프</title>
+<style>html, body { margin: 0; height: 100%; } body { display: flex; align-items: center; justify-content: center; background: #b98a63; color: #3b3733; font-family: "Malgun Gothic", sans-serif; word-break: keep-all; } main { background: #fff6e3; border-radius: 22px; padding: 36px 40px; width: min(440px, 88vw); box-sizing: border-box; } h1 { margin: 0 0 10px; font-size: 26px; } p { margin: 0; font-size: 17px; line-height: 1.65; } .hide { display: none; }</style></head>
+<body><main id="m" class="hide"><h1>이 주소로는 열리지 않아요</h1><p>게임 화면의 주소를 복사한 것 같아요. 디스코드 채널에 올라온 링크를 눌러서 들어와 주세요.</p></main>
+<script>
+(() => { // the address that stands above the running game: the tab that was playing goes back in when it is reloaded, anybody else is told where to start
+  let on = false; try { on = sessionStorage.getItem('healoff-on') === '1'; } catch (e) { /* then it is told */ }
+  if (on && window.top === window.self) location.replace(location.pathname.startsWith('/heal-off-play/') ? '/heal-off-play/' : '/'); else document.getElementById('m').classList.remove('hide');
+})();
+</script></body></html>
